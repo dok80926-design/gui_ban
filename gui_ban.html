@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Thư Tỏ Tình 💌</title>
+<style>
+    body {
+        background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+    }
+
+    .envelope {
+        background: #fff;
+        width: 350px;
+        padding: 25px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+        color: #ff4d6d;
+    }
+
+    button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        background: #ff4d6d;
+        color: white;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+    }
+
+    .letter {
+        display: none;
+        margin-top: 20px;
+        text-align: left;
+        font-size: 16px;
+        line-height: 1.6;
+        animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<div class="envelope">
+    <h1>💌 Có thư nè</h1>
+    <button onclick="openLetter()">Mở thư</button>
+
+    <div class="letter" id="letter">
+        <p>Gửi ebe iu,</p>
+        <p>
+            Có thể bạn không biết, nhưng a iu bn nhìu lém.
+        </p>
+        <p>
+            Mình không mong điều gì quá lớn, chỉ hy vọng có thể được ở bên,
+            quan tâm và chia sẻ với bạn nhiều hơn một chút.
+        </p>
+        <p>
+            Cóa đc hoggg.
+        </p>
+        <p>— A iu ebe nhìu 💖</p>
+    </div>
+</div>
+
+<script>
+    function openLetter() {
+        document.getElementById("letter").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
